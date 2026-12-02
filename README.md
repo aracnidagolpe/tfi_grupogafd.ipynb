@@ -25,9 +25,8 @@ Integrantes: Gomez Lara, Ferrara Sebastian, Araujo Martin, D'Aveta Tatiana Profe
 |B|Evento binario|`muy\_popular`|`Popularity > 70` (proporción ≈ 15,2%)|
 |U|Unidad de agrupamiento|`Artist`|13 artistas|
 
-**Pregunta de interés sobre B:** ¿El modo de una canción (mayor o menor) cambia
-
-la probabilidad de que sea muy popular (Popularity > 70)? Respuesta: Para determinar si el modo de una canción influye en la probabilidad de que sea muy popular, se compararon las probabilidades condicionales P(B|G) para los modos MAYOR y MENOR, utilizando la tabla de contingencia G × B de la sección 3.2.
+**Pregunta de interés sobre B:** ¿El modo de una canción (mayor o menor) cambia la probabilidad de que sea muy popular (Popularity > 70)?
+- Para determinar si el modo de una canción influye en la probabilidad de que sea muy popular, se compararon las probabilidades condicionales P(B|G) para los modos MAYOR y MENOR, utilizando la tabla de contingencia G × B de la sección 3.2.
 
 
 
